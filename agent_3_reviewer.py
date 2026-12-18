@@ -69,7 +69,6 @@ def agent_3_reviewer(state: BlogState) -> dict:
     response = llm.invoke(prompt)
     reviewed_text = response.content
 
-    # Run Sapling plagiarism check
     sapling_key = os.getenv("SAPLING_API_KEY", "")
     if sapling_key:
         print("--- [Agent 3] Checking Plagiarism with Sapling API ---")
