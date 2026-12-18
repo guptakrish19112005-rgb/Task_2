@@ -1,11 +1,3 @@
-
-
-# from state import BlogState
-# from llm_config import get_llm
-
-# def agent_3_reviewer(state: BlogState) -> dict:
-#     print("--- [Agent 3] Reviewing & Polishing ---")
-#     llm = get_llm()import os
 import json
 import urllib.request
 import urllib.error
@@ -97,6 +89,15 @@ def agent_3_reviewer(state: BlogState) -> dict:
         print("   [Info] SAPLING_API_KEY not set in .env; skipping plagiarism check.")
 
     return {"reviewed_content": reviewed_text}
+
+
+
+# from state import BlogState
+# from llm_config import get_llm
+
+# def agent_3_reviewer(state: BlogState) -> dict:
+#     print("--- [Agent 3] Reviewing & Polishing ---")
+#     llm = get_llm()import os
 #     prompt = f"""
 #     You are a senior editor. Review the following blog draft:
     
